@@ -93,6 +93,7 @@ rm -rf .kiro/skills/code-to-oas .kiro/skills/postman-to-oas   # replaced by gene
 See [RECIPES.md](./RECIPES.md) for step-by-step guides covering the most common workflows, including:
 
 - Running a **fix-only audit** from an existing report (skip re-running the audit)
+- Running a **fix-only scan** from an existing scan report (skip re-running the scan)
 - **Review-only mode**: see findings without applying any fixes
 - **Full pipeline** (audit + scan) in a single session
 - **Scan only** when the audit is already passing
